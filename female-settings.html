@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef3fa">
+  <title>女性机器人助教设置</title>
+  <link rel="stylesheet" href="./assets/settings.css">
+  <script src="./assets/settings.js" defer></script>
+</head>
+<body data-appearance="female" data-appearance-label="女性">
+  <main>
+    <h1>设置女性机器人助教</h1>
+    <div class="shell">
+      <figure>
+        <figcaption>形象预览</figcaption>
+        <img id="portrait" alt="女性机器人助教">
+      </figure>
+      <div class="panel">
+        <form id="settings" novalidate>
+          <div>
+            <label class="name-label" for="assistant-name" id="name-label"></label>
+            <input id="assistant-name" name="assistantName" type="text" autocomplete="off"
+              aria-describedby="name-error" required>
+            <p id="name-error" role="alert" hidden>请输入助教名字。</p>
+          </div>
+          <div id="option-groups"></div>
+          <button class="primary" type="submit">确认设置</button>
+        </form>
+        <section id="confirmed" aria-labelledby="confirmed-title" hidden>
+          <h2 id="confirmed-title" tabindex="-1">设置已确认</h2>
+          <dl id="summary"></dl>
+          <button class="secondary" id="edit" type="button">返回修改</button>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

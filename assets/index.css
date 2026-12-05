@@ -1,0 +1,19 @@
+nav { display: grid; gap: 16px; }
+h2 { margin: 0 0 14px; font-size: 1.125rem; }
+.links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.links a {
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 8px;
+  border: 1px solid #2357ad;
+  border-radius: 10px;
+  color: #194280;
+  font-weight: 650;
+  text-align: center;
+  text-decoration: none;
+}
+.links a.primary { background: #2357ad; color: #fff; }
+.links a:hover { background: #eaf2ff; }
+.links a.primary:hover { background: #1d498f; }
+.links a:focus-visible { outline: 3px solid #83abf0; outline-offset: 2px; }
