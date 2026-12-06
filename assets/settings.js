@@ -1,21 +1,21 @@
 // 在这里修改选项文案和默认值。发型、服装的选项键对应assets/images 中的图片文件名。
 const CONFIG = {
-  name: { label: '助教名字', placeholder: '给助教起个名字' },
+  name: { label: '机器人助教名字', placeholder: '给助教起个名字' },
   groups: [
     {
-      id: 'personality', label: '性格', defaultValue: 'patient',
+      id: 'personality', label: '性格类型', defaultValue: 'patient',
       options: { patient: '温和耐心', efficient: '干脆高效' }
     },
     {
-      id: 'voice', label: '声音', defaultValue: 'gentle',
+      id: 'voice', label: '声音类型', defaultValue: 'gentle',
       options: { gentle: '温柔', clear: '清爽', steady: '沉稳' }
     },
     {
-      id: 'hair', label: '发型', defaultValue: 'straight',
+      id: 'hair', label: '发型类型', defaultValue: 'straight',
       options: { straight: '短直发', curly: '短卷发' }
     },
     {
-      id: 'clothing', label: '服装', defaultValue: 'blue',
+      id: 'clothing', label: '服装颜色', defaultValue: 'blue',
       options: { blue: '蓝色', white: '白色' }
     }
   ]
